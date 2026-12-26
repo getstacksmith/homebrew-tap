@@ -3,9 +3,9 @@
 class Stacksmith < Formula
   desc "Run and inspect local development stacks defined in .stacksmith.yml"
   homepage "https://getstacksmith.app/"
-  url "https://github.com/getstacksmith/stacksmith-releases/releases/download/cli-v0.1.5/stacksmith-0.1.5-macos-arm64.tar.gz"
-  version "0.1.5"
-  sha256 "195cdfa5ddbad44bdb4d2a25b4a58ebace6d5ba7e6c3688fb7959292a8049ade"
+  url "https://github.com/getstacksmith/stacksmith-releases/releases/download/cli-v0.1.6/stacksmith-0.1.6-macos-arm64.tar.gz"
+  version "0.1.6"
+  sha256 "b4e55b48369bdc4af019cc9898be1bd2cc1ae536e05cca566250340db3227385"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
